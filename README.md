@@ -22,4 +22,4 @@ The focus is on building scalable, audit-ready environments that align security 
 - Business Impact Analysis
 
 ## Author
-Cybersecurity and GRC Consultant
+Cybersecurity and GRC Consultant |ISO 27001 & SOC 2 Specialist 
